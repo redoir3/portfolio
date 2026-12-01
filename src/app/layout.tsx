@@ -18,11 +18,7 @@ export const metadata: Metadata = {
     "Neuroscience + Management student who turns scientific insight and AI into practical products and business results. Portfolio highlighting research, product builds, and real-world impact.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
