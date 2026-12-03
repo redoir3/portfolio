@@ -1,69 +1,55 @@
 import Image from "next/image";
 
 export default function Home() {
-  const skills = [
-    { name: "Next.js", color: "bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-300" },
-    { name: "Supabase", color: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300" },
-    { name: "DeepLabCut", color: "bg-violet-100 text-violet-800 dark:bg-violet-900/40 dark:text-violet-300" },
-    { name: "R", color: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300" },
-    { name: "Product", color: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300" },
-    { name: "Sales", color: "bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-300" },
-  ];
+  const skills = ["Next.js", "Supabase", "DeepLabCut", "R", "Product", "Sales", "Research"];
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-[#0a0a0a] text-[#f5f5f5]">
       {/* Nav */}
-      <header className="sticky top-0 z-10 border-b border-zinc-200/80 bg-white/80 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/80">
-        <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-          <span className="bg-gradient-to-r from-sky-600 to-violet-600 bg-clip-text text-lg font-semibold tracking-tight text-transparent">
-            David A. Poirier
-          </span>
-          <div className="hidden gap-6 text-sm font-medium sm:flex">
-            <a href="#about" className="hover:text-sky-600 dark:hover:text-sky-400">About</a>
-            <a href="#work" className="hover:text-sky-600 dark:hover:text-sky-400">Work</a>
-            <a href="#experience" className="hover:text-sky-600 dark:hover:text-sky-400">Experience</a>
-            <a href="#research" className="hover:text-sky-600 dark:hover:text-sky-400">Research</a>
-            <a href="#contact" className="hover:text-sky-600 dark:hover:text-sky-400">Contact</a>
+      <header className="sticky top-0 z-10 border-b border-white/10 bg-black/70 backdrop-blur">
+        <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+          <span className="text-sm font-medium tracking-widest uppercase">David A. Poirier</span>
+          <div className="hidden gap-8 text-sm text-zinc-400 sm:flex">
+            <a href="#about" className="hover:text-white transition">About</a>
+            <a href="#work" className="hover:text-white transition">Work</a>
+            <a href="#experience" className="hover:text-white transition">Experience</a>
+            <a href="#research" className="hover:text-white transition">Research</a>
+            <a href="#contact" className="hover:text-white transition">Contact</a>
           </div>
         </nav>
       </header>
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-violet-50 py-20 md:py-28 dark:from-zinc-950 dark:via-zinc-900 dark:to-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <div className="grid items-center gap-12 md:grid-cols-[1.2fr_0.8fr]">
-            <div>
-              <p className="mb-4 text-sm font-medium uppercase tracking-wider text-sky-600 dark:text-sky-400">
+      <section className="relative px-6 py-32 md:py-48">
+        <div className="mx-auto max-w-6xl">
+          <div className="grid items-end gap-16 md:grid-cols-[1.4fr_0.6fr]">
+            <div className="fade-up">
+              <p className="mb-6 text-xs font-medium uppercase tracking-[0.3em] text-zinc-500">
                 Neuroscience · Product · Business
               </p>
-              <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
-                Turning scientific insight and AI into products and results.
+              <h1 className="text-5xl font-light leading-[1.05] tracking-tight md:text-7xl lg:text-8xl">
+                Turning insight<br />into products<br />and results.
               </h1>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-                Temple University student (Neuroscience / Management) who combines lab-trained rigor with the ability to ship real products and drive business outcomes.
+              <p className="mt-10 max-w-lg text-lg text-zinc-400">
+                Temple University student combining lab rigor with the ability to ship AI-powered products and drive real business outcomes.
               </p>
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-12 flex gap-6">
                 <a
                   href="#work"
-                  className="rounded-full bg-gradient-to-r from-sky-600 to-violet-600 px-6 py-3 text-sm font-medium text-white shadow-md transition hover:shadow-lg hover:brightness-110"
+                  className="group inline-flex items-center gap-2 text-sm font-medium uppercase tracking-wider text-white"
                 >
                   View work
-                </a>
-                <a
-                  href="#contact"
-                  className="rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-medium transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:hover:bg-zinc-800"
-                >
-                  Get in touch
+                  <span className="transition group-hover:translate-x-1">→</span>
                 </a>
               </div>
             </div>
-            <div className="flex justify-center md:justify-end">
+            <div className="flex justify-end">
               <Image
                 src="/DavidPoirierCareerPhoto.jpeg"
                 alt="David A. Poirier"
-                width={360}
-                height={360}
-                className="rounded-2xl object-cover shadow-xl ring-4 ring-white/50 dark:ring-zinc-800"
+                width={420}
+                height={520}
+                className="h-auto w-full max-w-sm rounded-lg object-cover opacity-90"
                 priority
               />
             </div>
@@ -72,37 +58,32 @@ export default function Home() {
       </section>
 
       {/* About */}
-      <section id="about" className="border-t border-zinc-200 bg-white py-20 dark:border-zinc-800 dark:bg-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-semibold tracking-tight">About</h2>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            I study the mechanisms of addiction, memory, and behavior while building AI-powered products that solve practical problems. My work spans computational analysis in the lab, product development (Next.js, Supabase, Vercel), and hands-on business execution—from acquiring members for a regional chamber of commerce to coordinating public events.
-          </p>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            This combination of scientific rigor, technical shipping ability, and real-world impact is what I bring to product, consulting, tech, and research roles.
+      <section id="about" className="border-t border-white/10 px-6 py-24">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">About</h2>
+          <p className="mt-8 max-w-3xl text-2xl leading-relaxed text-zinc-300 md:text-3xl">
+            I study addiction, memory, and behavior while building products that reduce real-world friction. Lab-trained analysis meets shipped software and business execution.
           </p>
         </div>
       </section>
 
       {/* Work */}
-      <section id="work" className="bg-gradient-to-b from-zinc-50 to-white py-20 dark:from-zinc-900 dark:to-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-semibold tracking-tight">Selected Work</h2>
-          <div className="mt-10 grid gap-8 md:grid-cols-2">
-            <article className="card-hover rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-950">
-              <div className="mb-3 h-1.5 w-16 rounded-full bg-gradient-to-r from-sky-500 to-violet-500" />
-              <h3 className="text-xl font-semibold">LocalScholar</h3>
-              <p className="mt-1 text-sm text-zinc-500">Founder / Developer · 2026</p>
-              <p className="mt-4 leading-relaxed text-zinc-600 dark:text-zinc-400">
-                Designed and launched an AI-powered web app (Next.js, Supabase, Vercel) that matches students with local, attainable scholarships. Reduced decision friction in educational funding with a live product.
+      <section id="work" className="border-t border-white/10 px-6 py-24">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">Selected Work</h2>
+          <div className="mt-12 grid gap-12 md:grid-cols-2">
+            <article className="hover-lift border border-white/10 p-8">
+              <p className="text-xs uppercase tracking-wider text-zinc-500">2026</p>
+              <h3 className="mt-4 text-3xl font-light">LocalScholar</h3>
+              <p className="mt-4 text-zinc-400">
+                AI-powered scholarship matching app (Next.js, Supabase, Vercel). Live product that reduces decision friction in educational funding.
               </p>
             </article>
-            <article className="card-hover rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-950">
-              <div className="mb-3 h-1.5 w-16 rounded-full bg-gradient-to-r from-emerald-500 to-sky-500" />
-              <h3 className="text-xl font-semibold">Embrago Inventory System</h3>
-              <p className="mt-1 text-sm text-zinc-500">Developer · 2026</p>
-              <p className="mt-4 leading-relaxed text-zinc-600 dark:text-zinc-400">
-                Built an AI-assisted inventory management system for a clothing startup. Handled logistics and merchandising workflows to improve tracking and decision support for a small-to-medium business.
+            <article className="hover-lift border border-white/10 p-8">
+              <p className="text-xs uppercase tracking-wider text-zinc-500">2026</p>
+              <h3 className="mt-4 text-3xl font-light">Embrago Inventory</h3>
+              <p className="mt-4 text-zinc-400">
+                AI-assisted inventory system for a clothing startup. Improved logistics and decision support for small-to-medium operations.
               </p>
             </article>
           </div>
@@ -110,128 +91,108 @@ export default function Home() {
       </section>
 
       {/* Experience */}
-      <section id="experience" className="border-t border-zinc-200 bg-white py-20 dark:border-zinc-800 dark:bg-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-semibold tracking-tight">Experience</h2>
-          <div className="mt-10 space-y-8">
-            <div className="card-hover rounded-xl border border-zinc-100 p-5 dark:border-zinc-800">
-              <h3 className="font-semibold">Intern — Pittsburgh North Regional Chamber of Commerce</h3>
-              <p className="text-sm text-sky-600 dark:text-sky-400">May 2026 – August 2026</p>
-              <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                Acquired 5+ new members through targeted outreach, sales pitches, and relationship building for a chamber serving 800+ businesses. Supported economic development and community advocacy.
+      <section id="experience" className="border-t border-white/10 px-6 py-24">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">Experience</h2>
+          <div className="mt-12 space-y-12">
+            <div className="hover-lift border-b border-white/10 pb-8">
+              <div className="flex justify-between text-sm text-zinc-500">
+                <span>Pittsburgh North Regional Chamber of Commerce</span>
+                <span>2026</span>
+              </div>
+              <h3 className="mt-2 text-2xl font-light">Intern</h3>
+              <p className="mt-3 max-w-2xl text-zinc-400">
+                Acquired 5+ new members through outreach and sales for a chamber serving 800+ businesses. Supported economic development.
               </p>
             </div>
-            <div className="card-hover rounded-xl border border-zinc-100 p-5 dark:border-zinc-800">
-              <h3 className="font-semibold">Undergraduate Research Assistant — Wimmer Lab, Temple University</h3>
-              <p className="text-sm text-violet-600 dark:text-violet-400">2025 – Present</p>
-              <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                Investigate neural, epigenetic, and behavioral mechanisms of addiction and memory using rodent models. Train and refine computational programs in DeepLabCut and R for behavioral scoring and analysis.
+            <div className="hover-lift border-b border-white/10 pb-8">
+              <div className="flex justify-between text-sm text-zinc-500">
+                <span>Wimmer Lab, Temple University</span>
+                <span>2025–Present</span>
+              </div>
+              <h3 className="mt-2 text-2xl font-light">Undergraduate Research Assistant</h3>
+              <p className="mt-3 max-w-2xl text-zinc-400">
+                Neural, epigenetic, and behavioral mechanisms of addiction and memory. DeepLabCut and R for behavioral analysis.
               </p>
             </div>
-            <div className="card-hover rounded-xl border border-zinc-100 p-5 dark:border-zinc-800">
-              <h3 className="font-semibold">AlphaX Intern — Alpha, Austin, TX</h3>
-              <p className="text-sm text-emerald-600 dark:text-emerald-400">January 2025 – May 2025</p>
-              <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                Researched and constructed plasma-enhanced CVD systems for graphene production. Collaborated on materials process development with applications in biosensors and neurotechnology interfaces.
+            <div className="hover-lift border-b border-white/10 pb-8">
+              <div className="flex justify-between text-sm text-zinc-500">
+                <span>Alpha, Austin, TX</span>
+                <span>2025</span>
+              </div>
+              <h3 className="mt-2 text-2xl font-light">AlphaX Intern</h3>
+              <p className="mt-3 max-w-2xl text-zinc-400">
+                Plasma-enhanced CVD systems for graphene production with applications in biosensors and neurotechnology.
               </p>
             </div>
-            <div className="card-hover rounded-xl border border-zinc-100 p-5 dark:border-zinc-800">
-              <h3 className="font-semibold">Special Events Coordinator Intern — Allegheny County</h3>
-              <p className="text-sm text-amber-600 dark:text-amber-400">May 2024 – August 2024</p>
-              <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                Coordinated planning, logistics, and execution of public events. Engaged citizens and stakeholders to support community outreach.
+            <div className="hover-lift pb-8">
+              <div className="flex justify-between text-sm text-zinc-500">
+                <span>Allegheny County</span>
+                <span>2024</span>
+              </div>
+              <h3 className="mt-2 text-2xl font-light">Special Events Coordinator Intern</h3>
+              <p className="mt-3 max-w-2xl text-zinc-400">
+                Planning, logistics, and execution of public events. Community outreach and stakeholder engagement.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Research & Skills */}
-      <section id="research" className="bg-gradient-to-b from-violet-50/50 to-white py-20 dark:from-zinc-900 dark:to-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-semibold tracking-tight">Research & Skills</h2>
-          <div className="mt-6 flex flex-wrap gap-2">
+      {/* Research */}
+      <section id="research" className="border-t border-white/10 px-6 py-24">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">Research & Skills</h2>
+          <div className="mt-8 flex flex-wrap gap-3">
             {skills.map((skill) => (
               <span
-                key={skill.name}
-                className={`rounded-full px-3 py-1 text-sm font-medium transition hover:scale-105 ${skill.color}`}
+                key={skill}
+                className="border border-white/20 px-4 py-1.5 text-sm text-zinc-300 transition hover:border-blue-500 hover:text-white"
               >
-                {skill.name}
+                {skill}
               </span>
             ))}
           </div>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            <div>
-              <h3 className="font-medium text-violet-700 dark:text-violet-400">Neuroscience & Research</h3>
-              <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                Behavioral analysis, rodent models, DeepLabCut, R, addiction/memory neuroscience, causal inference principles, computational modeling.
-              </p>
-            </div>
-            <div>
-              <h3 className="font-medium text-sky-700 dark:text-sky-400">AI & Product</h3>
-              <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-                Next.js, Supabase, Vercel, prompt engineering, AEO/GEO/SEO, shipping live AI-powered web applications.
-              </p>
-            </div>
-          </div>
-          <p className="mt-6 text-sm text-zinc-500">
-            Education: BA Neuroscience / Management, Temple University (Honors, GPA 3.85, Expected 2028)
+          <p className="mt-10 max-w-2xl text-zinc-400">
+            Behavioral analysis · Rodent models · Computational modeling · Next.js · Supabase · Prompt engineering
+          </p>
+          <p className="mt-4 text-sm text-zinc-500">
+            BA Neuroscience / Management · Temple University (Honors, 3.85) · Expected 2028
           </p>
         </div>
       </section>
 
       {/* Awards */}
-      <section className="border-t border-zinc-200 bg-white py-16 dark:border-zinc-800 dark:bg-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-semibold tracking-tight">Awards & Leadership</h2>
-          <ul className="mt-6 space-y-2 text-zinc-600 dark:text-zinc-400">
-            <li>• Chapter Secretary, Phi Mu Alpha Sinfonia (2026) — fundraising, recruitment, logistics</li>
-            <li>• Eagle Scout (2023) — led design and placement of 10 catfish spawning boxes</li>
-            <li>• Macy’s Thanksgiving Day Parade Performer (2025) — Temple Diamond Marching Band</li>
-            <li>• NSDA Academic All-American (2024); Gene Kelly Award Nominee (2023)</li>
+      <section className="border-t border-white/10 px-6 py-20">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">Awards & Leadership</h2>
+          <ul className="mt-8 space-y-3 text-zinc-400">
+            <li>Chapter Secretary, Phi Mu Alpha Sinfonia (2026)</li>
+            <li>Eagle Scout (2023) — 10 catfish spawning boxes</li>
+            <li>Macy’s Thanksgiving Day Parade (2025)</li>
+            <li>NSDA Academic All-American · Gene Kelly Award Nominee</li>
           </ul>
         </div>
       </section>
 
-      {/* Writing */}
-      <section className="bg-gradient-to-r from-amber-50 to-orange-50 py-16 dark:from-zinc-900 dark:to-zinc-950">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="text-2xl font-semibold tracking-tight">Writing</h2>
-          <p className="mt-4 max-w-2xl text-zinc-600 dark:text-zinc-400">
-            Selected essays and analysis on neuroscience, product, and decision-making. Full pieces live on Substack.
-          </p>
-          <a
-            href="https://substack.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-block text-sm font-medium text-amber-700 underline hover:text-amber-800 dark:text-amber-400"
-          >
-            Read on Substack →
-          </a>
-          <p className="mt-2 text-xs text-zinc-500">(Replace the link with your actual Substack URL)</p>
-        </div>
-      </section>
-
       {/* Contact */}
-      <section id="contact" className="border-t border-zinc-200 bg-white py-20 dark:border-zinc-800 dark:bg-zinc-950">
-        <div className="mx-auto max-w-5xl px-6 text-center">
-          <h2 className="text-2xl font-semibold tracking-tight">Contact</h2>
-          <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-            Open to product, consulting, tech, and research opportunities.
-          </p>
-          <div className="mt-6 flex flex-wrap justify-center gap-6 text-sm font-medium">
-            <a href="mailto:dpoirier1224@gmail.com" className="text-sky-600 underline hover:text-sky-700 dark:text-sky-400">
+      <section id="contact" className="border-t border-white/10 px-6 py-32 text-center">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-5xl font-light md:text-6xl">Let’s talk.</h2>
+          <p className="mt-6 text-zinc-400">Open to product, consulting, tech, and research roles.</p>
+          <div className="mt-10 flex flex-wrap justify-center gap-8 text-sm">
+            <a href="mailto:dpoirier1224@gmail.com" className="border-b border-transparent hover:border-white transition">
               dpoirier1224@gmail.com
             </a>
-            <a href="https://github.com/redoir3" target="_blank" rel="noopener noreferrer" className="text-violet-600 underline hover:text-violet-700 dark:text-violet-400">
+            <a href="https://github.com/redoir3" target="_blank" rel="noopener noreferrer" className="border-b border-transparent hover:border-white transition">
               GitHub
             </a>
-            <span>Philadelphia, PA</span>
+            <span className="text-zinc-500">Philadelphia, PA</span>
           </div>
         </div>
       </section>
 
-      <footer className="border-t border-zinc-200 py-8 text-center text-sm text-zinc-500 dark:border-zinc-800">
+      <footer className="border-t border-white/10 py-8 text-center text-xs text-zinc-600">
         © 2026 David A. Poirier
       </footer>
     </div>
