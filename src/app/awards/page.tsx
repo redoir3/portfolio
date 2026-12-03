@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Awards() {
   return (
@@ -23,7 +24,8 @@ export default function Awards() {
             <h3 className="mt-2 text-xl font-light">Eagle Scout</h3>
             <p className="mt-2 text-sm text-zinc-400">Led design and placement of 10 catfish spawning boxes for Glade Run Lake Conservancy.</p>
           </a>
-          <a href="https://youtu.be/c3jilr3e4no" target="_blank" rel="noopener noreferrer" className="hover-lift border border-white/10 p-6 block">
+          <a href="https://youtu.be/c3jilr3e4no" target="_blank" rel="noopener noreferrer" className="hover-lift border border-white/10 p-6 block overflow-hidden">
+            <Image src="/macys-band.jpg" alt="Temple Diamond Marching Band in Macy's Thanksgiving Day Parade" width={400} height={300} className="mb-4 w-full rounded object-cover" />
             <p className="text-xs uppercase tracking-wider text-zinc-500">2025</p>
             <h3 className="mt-2 text-xl font-light">Macy’s Thanksgiving Day Parade</h3>
             <p className="mt-2 text-sm text-zinc-400">Performed with Temple University Diamond Marching Band.</p>
