@@ -26,6 +26,11 @@ export default function About() {
         <p className="mt-6 text-lg leading-relaxed text-zinc-300">
           At Temple University I study Neuroscience and Management in the Honors Program (GPA 3.85, expected 2028). My work spans computational behavioral research, product development, and real-world business execution.
         </p>
+        <p className="mt-8">
+          <a href="https://daviread.substack.com/" target="_blank" rel="noopener noreferrer" className="text-blue-400 underline hover:text-blue-300">
+            Read my writing on Substack →
+          </a>
+        </p>
       </main>
     </div>
   );
