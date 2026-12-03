@@ -72,13 +72,14 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">Selected Work</h2>
           <div className="mt-12 grid gap-12 md:grid-cols-2">
-            <article className="hover-lift border border-white/10 p-8">
+            <a href="https://scholar-link-rh799gjcw-localscholarshiplink-s-projects.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover-lift border border-white/10 p-8 block">
               <p className="text-xs uppercase tracking-wider text-zinc-500">2026</p>
               <h3 className="mt-4 text-3xl font-light">LocalScholar</h3>
               <p className="mt-4 text-zinc-400">
                 AI-powered scholarship matching app (Next.js, Supabase, Vercel). Live product that reduces decision friction in educational funding.
               </p>
-            </article>
+              <span className="mt-6 inline-block text-sm text-blue-400">View live →</span>
+            </a>
             <article className="hover-lift border border-white/10 p-8">
               <p className="text-xs uppercase tracking-wider text-zinc-500">2026</p>
               <h3 className="mt-4 text-3xl font-light">Embrago Inventory</h3>
@@ -125,7 +126,7 @@ export default function Home() {
                 Plasma-enhanced CVD systems for graphene production with applications in biosensors and neurotechnology.
               </p>
             </div>
-            <div className="hover-lift pb-8">
+            <div className="hover-lift border-b border-white/10 pb-8">
               <div className="flex justify-between text-sm text-zinc-500">
                 <span>Allegheny County</span>
                 <span>2024</span>
@@ -133,6 +134,16 @@ export default function Home() {
               <h3 className="mt-2 text-2xl font-light">Special Events Coordinator Intern</h3>
               <p className="mt-3 max-w-2xl text-zinc-400">
                 Planning, logistics, and execution of public events. Community outreach and stakeholder engagement.
+              </p>
+            </div>
+            <div className="hover-lift pb-8">
+              <div className="flex justify-between text-sm text-zinc-500">
+                <span>Fox Chapel Golf Club</span>
+                <span>2021–2024</span>
+              </div>
+              <h3 className="mt-2 text-2xl font-light">Caddy (A+ Rated)</h3>
+              <p className="mt-3 max-w-2xl text-zinc-400">
+                Improved hospitality for members; developed thorough knowledge of golf operations and guest service.
               </p>
             </div>
           </div>
@@ -166,12 +177,28 @@ export default function Home() {
       <section className="border-t border-white/10 px-6 py-20">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-xs uppercase tracking-[0.3em] text-zinc-500">Awards & Leadership</h2>
-          <ul className="mt-8 space-y-3 text-zinc-400">
-            <li>Chapter Secretary, Phi Mu Alpha Sinfonia (2026)</li>
-            <li>Eagle Scout (2023) — 10 catfish spawning boxes</li>
-            <li>Macy’s Thanksgiving Day Parade (2025)</li>
-            <li>NSDA Academic All-American · Gene Kelly Award Nominee</li>
-          </ul>
+          <div className="mt-12 grid gap-8 md:grid-cols-2">
+            <a href="https://www.facebook.com/GladeRunLakeConservancy/posts/635754288868336/" target="_blank" rel="noopener noreferrer" className="hover-lift border border-white/10 p-6 block">
+              <p className="text-xs uppercase tracking-wider text-zinc-500">2023</p>
+              <h3 className="mt-2 text-xl font-light">Eagle Scout</h3>
+              <p className="mt-2 text-sm text-zinc-400">Led design and placement of 10 catfish spawning boxes for Glade Run Lake Conservancy.</p>
+            </a>
+            <a href="https://youtu.be/c3jilr3e4no" target="_blank" rel="noopener noreferrer" className="hover-lift border border-white/10 p-6 block">
+              <p className="text-xs uppercase tracking-wider text-zinc-500">2025</p>
+              <h3 className="mt-2 text-xl font-light">Macy’s Thanksgiving Day Parade</h3>
+              <p className="mt-2 text-sm text-zinc-400">Performed with Temple University Diamond Marching Band.</p>
+            </a>
+            <div className="hover-lift border border-white/10 p-6">
+              <p className="text-xs uppercase tracking-wider text-zinc-500">2026</p>
+              <h3 className="mt-2 text-xl font-light">Phi Mu Alpha Chapter Secretary</h3>
+              <p className="mt-2 text-sm text-zinc-400">Led fundraising, recruitment, logistics, and bookkeeping.</p>
+            </div>
+            <div className="hover-lift border border-white/10 p-6">
+              <p className="text-xs uppercase tracking-wider text-zinc-500">2024</p>
+              <h3 className="mt-2 text-xl font-light">NSDA Academic All-American</h3>
+              <p className="mt-2 text-sm text-zinc-400">GPA 3.7+ with superior distinction in speaking. Gene Kelly Award Nominee (2023).</p>
+            </div>
+          </div>
         </div>
       </section>
 
